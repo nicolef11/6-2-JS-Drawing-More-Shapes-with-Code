@@ -14,7 +14,14 @@ void draw(){
   ellipse(200, 300, 150, 150);
   ellipse(200, 200, 100, 100);
   ellipse(200, 120, 75, 75);
-  
+  ellipse(180, 110, 30, 30); // left eye
+  ellipse(220, 110, 30, 30); // right eye
+  ellipse(180, 110, 10, 10);
+  ellipse(220, 110, 10, 10);
+
+  rect(200, 130, 10, 10)
+  line(150, 90, 250, 90)
+  rect(176, 39, 50, 50);
 
 }
 
